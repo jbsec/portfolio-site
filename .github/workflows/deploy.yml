@@ -25,7 +25,7 @@ jobs:
       - name: Check for broken links
         uses: lycheeverse/lychee-action@v2
         with:
-          args: --no-progress --accept 200,429,999 --exclude linkedin.com --exclude scholar.google.com --exclude leetcode.com --exclude 'jbsec.github.io' index.html
+          args: --no-progress --accept 200,429,999 --exclude linkedin.com --exclude scholar.google --exclude leetcode.com --exclude 'jbsec.github.io' index.html
           fail: true
 
   deploy:

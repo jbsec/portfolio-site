@@ -221,6 +221,17 @@ ul { margin: 0; padding: 0; }
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .badge-patent { color: #0b1020; } }
 .badge-plan { border-style: dashed; }
 
+.sub-h { font-size: 1.05rem; font-weight: 700; margin: 8px 0 16px; color: var(--muted); text-transform: uppercase; letter-spacing: .06em; font-family: var(--mono); font-size: 13px; }
+.pubs { list-style: none; padding: 0; margin: 0 0 12px; display: grid; gap: 12px; }
+.pub { display: grid; grid-template-columns: 56px 1fr; gap: 16px; align-items: start; padding: 18px 20px; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); }
+.pub-year { font-family: var(--mono); font-size: 13px; color: var(--accent); padding-top: 2px; }
+.pub-title { font-weight: 600; line-height: 1.4; }
+.pub-meta { color: var(--muted); font-size: 14px; margin-top: 4px; }
+.pub-meta strong { color: var(--text); font-weight: 600; }
+.cites { font-family: var(--mono); font-size: 12px; padding: 2px 7px; border-radius: 6px; background: var(--accent-soft); color: var(--accent); }
+.pub-more { margin: 0 0 36px; font-weight: 600; font-size: 14.5px; }
+@media (max-width: 640px) { .pub { grid-template-columns: 1fr; gap: 4px; } }
+
 /* Education */
 .edu-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
 .edu { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 22px; }
